@@ -4,6 +4,8 @@
 
 # 🏆 Fortnite Performance Dashboard
 ### ASP.NET Core 8 MVC Esports Analytics & AI-Assisted Coaching System
+## 🚀 Live Demo
+Check out the live dashboard here: [Fortnite Performance Dashboard](https://fortnite-performance-dashboard-1.onrender.com)
 
 [![Framework](https://img.shields.io/badge/ASP.NET%20Core-8.0-512BD4?style=for-the-badge&logo=.net&logoColor=white)](https://dotnet.microsoft.com/)
 [![Language](https://img.shields.io/badge/C%23-12.0-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
