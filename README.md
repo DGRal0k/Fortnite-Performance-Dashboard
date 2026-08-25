@@ -2,22 +2,27 @@
 
 <img src="./assets/images/fortnite_ai_coaching.jpg" alt="Fortnite Performance Dashboard Analytics" width="750" style="border-radius: 12px; margin-bottom: 15px;" />
 
-# 🏆 Fortnite Performance Dashboard
+# Fortnite Performance Dashboard
+
 ### ASP.NET Core 8 MVC Esports Analytics & AI-Assisted Coaching System
-## 🚀 Live Demo
+
+## Live Demo
+
 Check out the live dashboard here: [Fortnite Performance Dashboard](https://fortnite-performance-dashboard-1.onrender.com)
 
-[![Framework](https://img.shields.io/badge/ASP.NET%20Core-8.0-512BD4?style=for-the-badge&logo=.net&logoColor=white)](https://dotnet.microsoft.com/)
-[![Language](https://img.shields.io/badge/C%23-12.0-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![Database](https://img.shields.io/badge/SQLite-3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![ORM](https://img.shields.io/badge/EF%20Core-8.0-68217A?style=for-the-badge&logo=nuget&logoColor=white)](https://learn.microsoft.com/en-us/ef/core/)
-[![Frontend](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-[![Visuals](https://img.shields.io/badge/Chart.js-4.4-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
-[![API](https://img.shields.io/badge/API-Fortnite--API.com-0078D4?style=for-the-badge&logo=fortnite&logoColor=white)](https://fortnite-api.com/)
+[![Framework](https://img.shields.io/badge/ASP.NET%20Core-8.0-512BD4?style=for-the-badge\&logo=.net\&logoColor=white)](https://dotnet.microsoft.com/)
+[![Language](https://img.shields.io/badge/C%23-12.0-239120?style=for-the-badge\&logo=csharp\&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![Database](https://img.shields.io/badge/SQLite-3-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)](https://www.sqlite.org/)
+[![ORM](https://img.shields.io/badge/EF%20Core-8.0-68217A?style=for-the-badge\&logo=nuget\&logoColor=white)](https://learn.microsoft.com/en-us/ef/core/)
+[![Frontend](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)](https://getbootstrap.com/)
+[![Visuals](https://img.shields.io/badge/Chart.js-4.4-FF6384?style=for-the-badge\&logo=chartdotjs\&logoColor=white)](https://www.chartjs.org/)
+[![API](https://img.shields.io/badge/API-Fortnite--API.com-0078D4?style=for-the-badge\&logo=fortnite\&logoColor=white)](https://fortnite-api.com/)
 
 <p align="center">
   <b>An esports analytics web platform engineered with ASP.NET Core MVC. Syncs player match stats via Fortnite-API.com, computes esports KPIs, renders Chart.js trends, and generates rule-based AI coaching recommendations.</b>
 </p>
+
+---
 
 [Key Features](#-key-features) • [MVC Architecture](#-architecture--mvc-design-pattern) • [Flowcharts & Diagrams](#-system-flowcharts--diagrams) • [Database Schema](#-database-schema--erd) • [Performance Charts](#-performance-analytics--charts) • [AI Coaching Engine](#-ai-assisted-coaching-engine) • [Installation](#-installation--getting-started)
 
@@ -25,7 +30,7 @@ Check out the live dashboard here: [Fortnite Performance Dashboard](https://fort
 
 </div>
 
-## 📌 Case Study & Overview
+## Case Study & Overview
 
 In competitive Battle Royale games like **Fortnite**, players generate rich match telemetries—eliminations, survival placement, weapon accuracy, and K/D ratios. However, checking stats across scattered tools obscures historical improvement trends.
 
@@ -33,78 +38,78 @@ The **Fortnite Performance Dashboard** unifies player match data into a clean AS
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-- **🎮 Fortnite Account Sync**: Link Epic Games usernames to fetch real-time match statistics from `Fortnite-API.com`.
-- **📊 Chart.js Analytics**: Visual breakdowns of K/D Ratios, Win Rates, Weapon Accuracy, and Match Volume trends.
-- **🤖 Rule-Based AI Coaching**: Automated advice generator evaluating player metrics against competitive thresholds.
-- **🛡️ Clean MVC & Service Layer**: Decoupled N-tier architecture keeping controllers lightweight and business logic encapsulated.
-- **👥 Role-Based Access Control (RBAC)**: Distinct permissions for **Players** (sync & view stats/coaching) and **Administrators** (manage roster & game mode categories).
-- **⚡ Rate-Limit Protection**: Built-in cooldown handling for `Fortnite-API.com` free-tier rate limits (10 requests/min, conservative default).
+* **Fortnite Account Sync**: Link Epic Games usernames to fetch real-time match statistics from `Fortnite-API.com`.
+* **Chart.js Analytics**: Visual breakdowns of K/D Ratios, Win Rates, Weapon Accuracy, and Match Volume trends.
+* **Rule-Based AI Coaching**: Automated advice generator evaluating player metrics against competitive thresholds.
+* **Clean MVC & Service Layer**: Decoupled N-tier architecture keeping controllers lightweight and business logic encapsulated.
+* **Role-Based Access Control (RBAC)**: Distinct permissions for **Players** (sync & view stats/coaching) and **Administrators** (manage roster & game mode categories).
+* **Rate-Limit Protection**: Built-in cooldown handling for `Fortnite-API.com` free-tier rate limits (10 requests/min, conservative default).
 
 ---
 
-## 🏗️ Architecture & MVC Design Pattern
+## Architecture & MVC Design Pattern
 
 The application enforces a **Layered (N-Tier) ASP.NET Core MVC Architecture**, ensuring clear separation of concerns:
 
-```
-       +-------------------------------------------------------------+
-       |               PRESENTATION LAYER (Razor Views)              |
-       |             HTML5 / Bootstrap 5 / Chart.js Data             |
-       +------------------------------+------------------------------+
+```text
+        +-------------------------------------------------------------+
+        |               PRESENTATION LAYER (Razor Views)              |
+        |             HTML5 / Bootstrap 5 / Chart.js Data             |
+        +------------------------------+------------------------------+
                                       |
                                       v
-       +-------------------------------------------------------------+
-       |                 CONTROLLER LAYER (Thin MVC)                 |
-       |       DashboardController | AccountController | Admin       |
-       +------------------------------+------------------------------+
+        +-------------------------------------------------------------+
+        |                 CONTROLLER LAYER (Thin MVC)                 |
+        |       DashboardController | AccountController | Admin       |
+        +------------------------------+------------------------------+
                                       |
                                       v
-       +-------------------------------------------------------------+
-       |                   BUSINESS SERVICE LAYER                    |
-       |  FortniteApiClient  |  StatsService  | RecommendationEngine  |
-       +------------------------------+------------------------------+
+        +-------------------------------------------------------------+
+        |                   BUSINESS SERVICE LAYER                    |
+        |  FortniteApiClient  |  StatsService  | RecommendationEngine  |
+        +------------------------------+------------------------------+
                                       |
                                       v
-       +-------------------------------------------------------------+
-       |                  DATA ACCESS LAYER (EF Core)                |
-       |               ApplicationDbContext / Entity Models          |
-       +------------------------------+------------------------------+
+        +-------------------------------------------------------------+
+        |                  DATA ACCESS LAYER (EF Core)                |
+        |               ApplicationDbContext / Entity Models          |
+        +------------------------------+------------------------------+
                                       |
                                       v
-       +-------------------------------------------------------------+
-       |                     DATABASE ENGINE                         |
-       |                        SQLite                                |
-       +-------------------------------------------------------------+
+        +-------------------------------------------------------------+
+        |                     DATABASE ENGINE                         |
+        |                        SQLite                                |
+        +-------------------------------------------------------------+
 ```
 
 ### Applied Design Patterns
 
-| Pattern | Location | Architectural Purpose |
-| :--- | :--- | :--- |
-| **MVC Pattern** | Web Core | Decouples HTTP request routing, data representation, and UI views. |
-| **Service Layer** | `Services/` | Encapsulates third-party API calls and KPI computations outside controllers. |
-| **Strategy Pattern** | `IRecommendationEngine.cs` | Allows swapping rule-based coaching for AI/LLM models without modifying DB/Controllers. |
-| **Repository Semantics**| EF Core `DbContext` | Native unit-of-work state tracking and LINQ abstractions. |
-| **Dependency Injection**| ASP.NET Core Native DI | Registers services with scoped lifecycles for testability and loose coupling. |
+| Pattern                  | Location                   | Architectural Purpose                                                                   |
+| :----------------------- | :------------------------- | :-------------------------------------------------------------------------------------- |
+| **MVC Pattern**          | Web Core                   | Decouples HTTP request routing, data representation, and UI views.                      |
+| **Service Layer**        | `Services/`                | Encapsulates third-party API calls and KPI computations outside controllers.            |
+| **Strategy Pattern**     | `IRecommendationEngine.cs` | Allows swapping rule-based coaching for AI/LLM models without modifying DB/Controllers. |
+| **Repository Semantics** | EF Core `DbContext`        | Native unit-of-work state tracking and LINQ abstractions.                               |
+| **Dependency Injection** | ASP.NET Core Native DI     | Registers services with scoped lifecycles for testability and loose coupling.           |
 
 ---
 
-## 📊 System Flowcharts & Diagrams
+## System Flowcharts & Diagrams
 
 ### 1. High-Precision Request & Execution Sequence
 
 ```mermaid
 sequenceDiagram
     autonumber
-    actor Player as 🎮 Player (Browser)
-    participant View as 🖼️ Razor / Chart.js UI
-    participant Ctrl as 🎛️ DashboardController
-    participant Service as ⚙️ StatsService
-    participant API as 🌐 Fortnite-API.com Client
-    participant Engine as 🧠 RecommendationEngine
-    participant DB as 💾 SQLite (EF Core)
+    actor Player as Player (Browser)
+    participant View as Razor / Chart.js UI
+    participant Ctrl as DashboardController
+    participant Service as StatsService
+    participant API as Fortnite-API.com Client
+    participant Engine as RecommendationEngine
+    participant DB as SQLite (EF Core)
 
     Player->>View: Clicks "Sync Stats" Button
     View->>Ctrl: POST /Dashboard/SyncStats (PlayerId)
@@ -149,34 +154,34 @@ sequenceDiagram
 
 ```mermaid
 flowchart TB
-    subgraph PRESENTATION["🖼️ Presentation Layer (Client Side)"]
-        UI["🖥️ Razor Views & Bootstrap Layout"]
-        CHART["📈 Chart.js Render Engine (K/D & Win Rates)"]
-        NOTIF["🔔 Client Cooldown Timer & Toast Alerts"]
+    subgraph PRESENTATION["Presentation Layer (Client Side)"]
+        UI["Razor Views & Bootstrap Layout"]
+        CHART["Chart.js Render Engine (K/D & Win Rates)"]
+        NOTIF["Client Cooldown Timer & Toast Alerts"]
     end
 
-    subgraph CONTROLLER["🎛️ Controller Layer (ASP.NET Core MVC)"]
-        AUTH_CTRL["🔐 AccountController\n(Login / Register / Roles)"]
-        DASH_CTRL["📊 DashboardController\n(View Stats / Trigger Sync)"]
-        ADMIN_CTRL["🛡️ AdminController\n(Manage Players & Categories)"]
+    subgraph CONTROLLER["Controller Layer (ASP.NET Core MVC)"]
+        AUTH_CTRL["AccountController\n(Login / Register / Roles)"]
+        DASH_CTRL["DashboardController\n(View Stats / Trigger Sync)"]
+        ADMIN_CTRL["AdminController\n(Manage Players & Categories)"]
     end
 
-    subgraph SERVICES["⚙️ Business Service Layer"]
-        API_CLIENT["🌐 FortniteApiClient\n(Centralized API Key & HTTP Client)"]
-        STATS_SVC["📐 StatsService\n(K/D Ratio & Accuracy Delta Calculator)"]
-        COACH_ENG["🧠 RecommendationEngine\n(Strategy Pattern Rule Evaluator)"]
+    subgraph SERVICES["Business Service Layer"]
+        API_CLIENT["FortniteApiClient\n(Centralized API Key & HTTP Client)"]
+        STATS_SVC["StatsService\n(K/D Ratio & Accuracy Delta Calculator)"]
+        COACH_ENG["RecommendationEngine\n(Strategy Pattern Rule Evaluator)"]
     end
 
-    subgraph DATA["💾 Data Access & Persistence"]
-        EF_CORE["⚡ Entity Framework Core 8\n(ApplicationDbContext & LINQ Queries)"]
-        SQL_DB[("🗄️ SQLite\n(Users, Players, Stats, Recommendations)")]
+    subgraph DATA["Data Access & Persistence"]
+        EF_CORE["Entity Framework Core 8\n(ApplicationDbContext & LINQ Queries)"]
+        SQL_DB[("SQLite\n(Users, Players, Stats, Recommendations)")]
     end
 
     %% User Interaction Flow
     UI -->|HTTP Request| DASH_CTRL
     DASH_CTRL -->|Call Async Service| STATS_SVC
     STATS_SVC -->|Fetch Telemetry| API_CLIENT
-    API_CLIENT -->|HTTP GET API Key| EXT_API["☁️ Fortnite-API.com"]
+    API_CLIENT -->|HTTP GET API Key| EXT_API["Fortnite-API.com"]
     EXT_API -->|JSON Telemetry Data| API_CLIENT
     API_CLIENT -->|Raw Telemetry| STATS_SVC
     STATS_SVC -->|Calculate KPIs| COACH_ENG
@@ -191,7 +196,7 @@ flowchart TB
 
 ---
 
-## 🗄️ Database Schema & ERD
+## Database Schema & ERD
 
 The database schema is fully normalized and implemented in **SQLite** with Entity Framework Core annotations and foreign key constraints:
 
@@ -238,7 +243,7 @@ erDiagram
 
 ---
 
-## 📈 Performance Analytics & Charts
+## Performance Analytics & Charts
 
 The dashboard generates real-time telemetry visual breakdowns using **Chart.js** on the frontend. Below are the structured KPI metrics rendered for each player session:
 
@@ -265,7 +270,7 @@ xychart-beta
 
 ---
 
-## 🤖 AI-Assisted Coaching Engine
+## AI-Assisted Coaching Engine
 
 The **RecommendationEngine** evaluates match performance against competitive thresholds:
 
@@ -277,13 +282,13 @@ public class RuleBasedRecommendationEngine : IRecommendationEngine
         var recommendations = new List<string>();
 
         if (stat.Accuracy < 0.25f) {
-            recommendations.Add("🎯 Low Accuracy (<25%): Focus on bloom control and trigger discipline.");
+            recommendations.Add("Low Accuracy (<25%): Focus on bloom control and trigger discipline.");
         }
         if (stat.KDRatio < 1.5f) {
-            recommendations.Add("⚔️ Low K/D (<1.5): Work on high-ground retakes during mid-game rotations.");
+            recommendations.Add("Low K/D (<1.5): Work on high-ground retakes during mid-game rotations.");
         }
         if (stat.Wins / (float)Math.Max(1, stat.MatchesPlayed) < 0.10f) {
-            recommendations.Add("🏆 Win Rate < 10%: Avoid hot dropping; prioritize edge POIs for safer looting.");
+            recommendations.Add("Win Rate < 10%: Avoid hot dropping; prioritize edge POIs for safer looting.");
         }
         return recommendations;
     }
@@ -292,9 +297,9 @@ public class RuleBasedRecommendationEngine : IRecommendationEngine
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
-```
+```text
 Fortnite-Performance-Dashboard/
 ├── assets/
 │   └── images/                  # Graphic asset for README header
@@ -328,12 +333,13 @@ Fortnite-Performance-Dashboard/
 
 ---
 
-## ⚙️ Quick Start
+## Quick Start
 
 **Option A — Visual Studio**
 
 1. Clone the repo and open `FortniteDashboard.slnx` (or `FortniteDashboard.sln`).
 2. Right-click the project → **Manage User Secrets**, and add:
+
    ```json
    {
      "FortniteApi:ApiKey": "your-real-fortnite-api.com-key",
@@ -341,6 +347,7 @@ Fortnite-Performance-Dashboard/
    }
    ```
 3. Open **Tools → NuGet Package Manager → Package Manager Console** and run:
+
    ```
    Add-Migration InitialCreate
    Update-Database
